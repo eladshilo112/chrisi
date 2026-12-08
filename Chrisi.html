@@ -1,0 +1,172 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer"><title>כריסי | חדר השיחה</title><style>*{box-sizing:border-box}body{margin:0;color:#212638;background:#fbfbfe;font:16px Arial,sans-serif}button,input,textarea{font:inherit;color:inherit}button,a{cursor:pointer;border:0;background:none;text-decoration:none;color:inherit}button{border-radius:11px;padding:10px 13px}button:hover,a:hover{filter:brightness(.94);text-decoration:underline}button:disabled{opacity:.48;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #9482ff;outline-offset:2px}[hidden],#shade,#menu{display:none!important}.defs{position:absolute}#app{display:flex;height:100dvh}aside{width:276px;background:#181c31;color:#e9eaf5;display:flex;flex-direction:column;padding:28px 19px 18px;gap:13px;flex-shrink:0}svg{width:38px;height:38px}.brand{display:grid;grid-template-columns:48px 1fr;align-items:center;font-size:26px;font-weight:bold;margin:0 6px 15px}.brand svg{grid-row:span 2;color:#ada5ff}.brand small{font-size:13px;font-weight:400;color:#b1b6cd}aside button,aside a{text-align:right;font-size:15px}aside>a{padding:8px 13px}#new{background:#dedbff;color:#28234e;font-weight:bold}#new b{font-size:20px;vertical-align:middle;margin-left:6px}#search{width:100%;padding:11px;background:#242941;border:1px solid #373d55;border-radius:10px;font-size:14px;color:white}#search::placeholder{color:#bec3d9}h3{font-size:13px;color:#a9b1cd;margin:14px 8px 0}#list{overflow:auto;flex:1;font-size:14px;color:#b8c0d9;line-height:1.6;padding:4px}#list button{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:white}#list button:hover,#list .active,aside>button:hover{background:#333953}footer{color:#c6cbe1;border-top:1px solid #373d55;padding:12px 8px 0;font-size:13px;line-height:34px}footer a,footer button{font-size:13px}#logout{float:left;padding:0 4px}
+main{display:flex;flex:1;min-width:0;flex-direction:column;background:radial-gradient(ellipse at 50% 35%,#f0efff 0,transparent 52%),#fafbfe}header{display:flex;align-items:center;gap:12px;padding:15px 28px;border-bottom:1px solid #e6e7f1;background:#ffffffad}header strong{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}#memory{margin-right:auto;background:white;border:1px solid #dedfea;font-size:14px;white-space:nowrap}#scroll{overflow:auto;min-height:0;flex:1;display:flex;flex-direction:column}section{width:min(790px,92%);margin-inline:auto}#welcome{text-align:center;margin-block:auto;padding:30px 0}.orb{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#a29aff,#5e49d3 58%,#342991);color:white;margin:auto;box-shadow:0 0 0 8px #e6e3ff,0 12px 36px #6956d842}.orb svg{width:49px;height:49px}h1{font-size:clamp(30px,3.4vw,46px);letter-spacing:-1.6px;margin:26px 0 10px}p{line-height:1.55;color:#5a6075;margin:8px 0}#sub{font-size:18px}#starters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}#starters button{text-align:right;padding:19px;background:#ffffffde;border:1px solid #e0e1ef;border-radius:17px;line-height:1.5;box-shadow:0 4px 12px #33335905}#starters button:hover{border-color:#8977ee;transform:translateY(-2px);text-decoration:none}#starters b{color:#5845bb;display:block;font-size:14px;margin-bottom:9px}#feed{line-height:1.75;font-size:17px}article{white-space:pre-wrap;overflow-wrap:anywhere;margin:18px 0;padding:5px 8px}article.user{background:#ebe8ff;padding:13px 18px;border-radius:18px 18px 5px 18px;width:fit-content;max-width:88%;margin-right:auto}article b{display:block;font-size:15px;color:#5845bb;margin-bottom:6px}#bottom{padding:8px 0 14px}#modes,#actions,.controls,.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap}#modes{margin:6px 0 10px}#modes button,#actions button{font-size:14px;color:#535970}#modes [aria-pressed=true],#actions button{background:#e8e5ff;color:#4b38b2;font-weight:bold}#actions button{background:white;border:1px solid #dddaef}#status,#issue{font-size:14px;color:#914312;line-height:1.5}.compose{border:1px solid #d0cee5;background:white;box-shadow:0 8px 28px #28234e0e;border-radius:22px;padding:14px 18px 12px}.compose:focus-within{border-color:#8470ee}textarea,input{background:white;border:1px solid #d8d8e7;border-radius:10px;padding:10px}textarea{resize:vertical;width:100%;line-height:1.5}#q{border:0;outline:0;font-size:17px;resize:none;padding:3px;max-height:23dvh}.controls{font-size:14px;color:#525c70;gap:15px}.controls label{cursor:pointer}input[type=checkbox]{accent-color:#604bce;vertical-align:middle}#send,#save{background:#5d48ce;color:white}#send{margin-right:auto;border-radius:50%;width:43px;height:43px;padding:0;font-size:27px}#fine{color:#646981;font-size:12px;text-align:center;padding-top:9px}#info{padding:3px;text-decoration:underline}dialog{border:0;border-radius:22px;padding:26px;width:min(510px,94vw);max-height:92dvh;color:inherit}dialog::backdrop{background:#17182f66}.close{float:left;font-size:22px}h2{margin:8px 0}#fields label{display:block;margin:13px 0;font-size:14px;font-weight:bold}#fields textarea,#fields input{display:block;width:100%;margin-top:5px;font-weight:400;font-size:16px}#erase{color:#a53040;margin-right:auto}#loading{text-align:center;margin-top:20vh}
+@media(max-width:850px){aside{display:none;position:fixed;inset:0 0 0 auto;z-index:4;max-width:85vw}.open aside{display:flex}.open #shade{display:block!important;position:fixed;inset:0;background:#181c3166;z-index:3}#menu{display:block!important}header{padding:9px;gap:4px}#memory{font-size:13px}#starters{grid-template-columns:1fr;gap:7px;margin-top:17px}#starters button{padding:12px 14px;font-size:15px}#starters b{display:inline;margin-left:8px}.orb{height:54px;width:54px}.orb svg{width:36px}#welcome{padding:22px 0 12px}h1{margin:17px 0 6px}#sub{font-size:16px}#modes button,#actions button{padding:9px;font-size:13px}.controls{gap:4px;font-size:12px}#send{width:36px;height:36px}#bottom{padding-bottom:max(9px,env(safe-area-inset-bottom))}.compose{padding:10px}#fine{font-size:11px}#modes{gap:2px}#feed{font-size:16px}}
+</style>
+<body><svg width="0" height="0" class="defs" aria-hidden="true"><defs><symbol id="wave" viewBox="0 0 48 48"><path d="M5 24v3m6-10v15m6-22v27m6-21v16m6-25v32m6-26v20m6-13v7" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" fill="none"/></symbol></defs></svg>
+<div id="loading" role="alert">מתחבר לכריסי…</div>
+<div id="app" hidden>
+<button id="shade" aria-label="סגירת תפריט"></button><aside>
+<div class="brand"><svg><use href="#wave"/></svg>כריסי<small>מאמן משא ומתן · התנסות</small></div>
+<button id="new"><b>＋</b> שיחה חדשה</button>
+<input id="search" type="search" placeholder="חיפוש לפי שם שיחה" aria-label="חיפוש לפי שם שיחה">
+<h3>השיחות שלי</h3><div id="list"></div>
+<button id="profile">◎　התיק המקצועי שלי</button>
+
+<footer><a href="https://arbel-group.co.il/he/sales-dojo" target="_blank" rel="noreferrer">ארבל</a>　×　<a href="https://arbel-group.co.il/he/aination" target="_blank" rel="noreferrer">AINATION</a></footer>
+</aside>
+<main><header><button id="menu" aria-label="השיחות שלי">☰</button><strong id="title">שיחה חדשה</strong><button id="memory">◇　זיכרון השיחה</button></header>
+<div id="scroll"><section id="welcome"><div class="orb"><svg><use href="#wave"/></svg></div>
+<h1>איזו שיחה מחכה לך?</h1><p id="sub">בחרו מקרה לתרגול או כתבו משפט מהשיחה.</p>
+<div id="starters"></div></section>
+<section id="feed" role="log" aria-live="polite"></section></div>
+<section id="bottom"><div id="status" role="status"></div><div id="actions"></div>
+<div id="modes"></div>
+<div class="compose"><textarea id="q" rows="2" maxlength="4000" aria-label="הודעה לכריסי" placeholder="מה הצד השני אמר לך?"></textarea>
+<div class="controls"><label><input type="checkbox" id="persist"> שמירה במחשב</label><label><input type="checkbox" id="attach"> צירוף התיק המקצועי</label><label hidden id="aiLabel"><input id="ai" type="checkbox"> מודל מקומי</label><button id="send" aria-label="שליחה לכריסי" title="שליחה לכריסי">↑</button></div></div>
+<div id="fine">מהדורת התנסות · תרגול מובנה במכשיר שלך <button id="info">איך זה עובד?</button></div></section>
+</main></div>
+<dialog id="panel"><button class="close" aria-label="סגירה">×</button><h2 id="heading"></h2><p id="hint"></p><div id="fields"></div><p id="issue" role="alert"></p><div class="row"><button id="save">שמירה</button><button id="erase">מחיקה</button></div></dialog>
+<script>'use strict';
+const $=id=>document.getElementById(id), set=(id,t)=>$(id).textContent=t;
+const modes={live:'ייעוץ',mirror:'הדגמה',train:'סימולציה',review:'משוב'};
+const blank=()=>({id:'',version:0,notes:{name:'',goal:'',facts:'',next:''},turns:[]});
+let chat=blank(),items=[],mode='live',busy=false,profile={},pending='',editing='';
+const btn=(id,t,fn)=>{let b=document.createElement('button');b.textContent=t;b.onclick=fn;$(id).append(b);return b};
+const guided=[
+ [/מגייס|משרה|קורות חיים|לינקדאין/, 'פנייה למגייסים','איזה הישג אחד שלך עונה ישירות על דרישה במשרה?', 'היי, ראיתי שאתם מחפשים מישהו שייקח אחריות על [תחום]. בתפקיד האחרון שלי [הישג רלוונטי]. זה הכיוון שאתם מחפשים?', 'מה בניסיון שלך מתאים דווקא לתפקיד שלנו?', 'בחר דוגמה שאפשר לבדוק. אם כבר סוכם מועד לתשובה, חכה לו.'],
+ [/שכר|משכורת|העלאה|בונוס/,'שכר','מה מתוך ההצעה עדיין פתוח לשינוי?', 'אני רוצה להצטרף. אם שכר הבסיס קבוע, נוכל לקבוע כבר עכשיו מתי נבחן אותו מחדש ועל סמך אילו תוצאות?', 'זה השכר שאושר לי. מה יאפשר לך לקבל החלטה?', 'אם יש גמישות, בקש רכיב אחד שחשוב לך. אם אין, בדוק את ההצעה מול החלופה שלך.'],
+ [/הנח|יקר|מחיר|תקציב|להוריד|תשלום|אחוז|%/,'מחיר','מה עומד מאחורי הבקשה להנחה, הסכום הכולל או מועד התשלום?', 'בוא נבדוק מה יקדם אותנו. אם נשנה את מועדי התשלום ונשמור על המחיר, זה יעזור?', 'יש לי הצעה זולה יותר. למה שאסגור דווקא איתך?', 'אם הסכום קשיח, בדוק שינוי בהיקף. אם הבעיה היא תזרים, בדוק פריסה לפני ויתור על המחיר.'],
+ [/דחוף|מחר|היום|זמן|שבוע|דדליין/,'מועד','מה חייב להיות מוכן עד המועד הזה?', 'אני רוצה שנעמוד במה שחשוב לכם. מה חייב להיות בידיכם לפגישה ומה יכול להגיע אחריה?', 'אם אין לי הכול עד מחר, אני בבעיה. אפשר להתחייב?', 'בדוק מה באמת קורה כשהמועד חולף. הצע מסירה בשלבים רק אם היא אפשרית.'],
+ [/כועס|עצבנ|חוצפה|פגע|נמאס/,'שיחה טעונה','איזו תוצאה עדיין חשובה לך אחרי שהכעס יעבור?', 'אני רוצה רגע לבדוק שהבנתי מה הפריע לך לפני שאני עונה.', 'כבר הסברתי את זה פעמיים. למה שום דבר לא השתנה?', 'עצור אחרי השיקוף ותן לצד השני לתקן אותך.'],
+ [/.*/s,'הכנה','מה היית רוצה שהצד השני יעשה בסוף השיחה?', 'חשוב לי למצוא פתרון שיעבוד לשנינו. מה מבחינתך חייב לקרות כדי שנוכל להתקדם?', 'אני לא משוכנע שזה מתאים לנו. מה בעצם אתה מציע?', 'הפרד בין הבקשה לבין הצורך. אם אין דרך לעמוד בתנאי הכרחי, מותר לעצור.']
+];
+function reply(d,turns){
+ const q=d.question,real=turns.filter(t=>t.mode==='live'),prev=real.at(-1)?.question||'';
+ const stop=/שלא (?:א|ל|ת)פנ|לא (?:ליצור|לפנות|להתקשר|לכתוב|לשלוח)|תפסיק לפנות|עזוב אותי|הסר אותי/;
+ if(stop.test(q)||real.some(t=>stop.test(t.question)))return 'כשהצד השני ביקש להפסיק קשר, עוצרים כאן. אפשר לתרגל מקרה אחר בשיחה חדשה.';
+ const row=[q,...real.slice(-4).reverse().map(t=>t.question),d.notes.goal].map(s=>guided.find(r=>r[0].test(s))).find(r=>r&&r!==guided.at(-1))||guided.at(-1);
+ const [,topic,question,draft,role,tip]=row;
+ const goal=d.profile&&profile.goal?'\nיעד האימון שלך להיום הוא '+profile.goal:'';
+ if(q.startsWith('סכם בקצרה'))return ['מיקוד · '+topic,d.notes.goal&&'מטרה · '+d.notes.goal,d.notes.facts&&'עובדות שאישרת · '+d.notes.facts,prev&&'הפנייה האחרונה שלך · '+prev,'הצעד הבא · '+(d.notes.next||question)].filter(Boolean).join('\n');
+ if(d.mode==='train'){
+   if(turns.at(-1)?.mode!=='train'||q.startsWith('בוא נתרגל'))return 'בתרגיל אני הצד השני.\n״'+role+'״';
+   if(/מה|איך|איזה|מדוע|למה|אפשר|האם/.test(q))return '״'+({'מחיר':'הסכום הכולל בסדר, אבל החודש כבר אין לי תקציב.','שכר':'יש גמישות במועד בחינת השכר. מה היית רוצה שנמדוד?','פנייה למגייסים':'חשוב לנו לראות דוגמה לתוצאה שהובלת בעצמך.','מועד':'למעשה, רק התקציר חייב להיות מוכן לפגישה.','שיחה טעונה':'מפריע לי שאני צריך לרדוף אחרי עדכונים.'}[topic]||'אני צריך להבין מה הצעד הראשון ומי אחראי לו.')+'״';
+   return '״אני עדיין מתלבט. מה יקרה אם לא נגיע להסכמה היום?״'
+ }
+ if(d.mode==='review'){
+   let attempt=q.startsWith('תן לי משוב')?turns.filter(t=>!t.question.startsWith('בוא נתרגל')&&t.mode!=='review').at(-1)?.question:q;
+   if(!attempt)return 'כתוב את המשפט שאמרת לצד השני. נבחן רגע אחד ממנו.';
+   return 'כתבת ״'+attempt.slice(0,150)+'״.\n'+(attempt.includes('?')?'כבר יש כאן שאלה. נסה לעצור אחריה ולתת לצד השני מקום לענות.':'נסה לסיים בשאלה אחת שתחשוף מה מעכב אותם.')+'\nנסה שוב במילים שלך. '+question+goal
+ }
+ if(d.mode==='mirror')return 'בטון רגוע, ואז לעצור ולחכות לתגובה.\n״'+draft+'״';
+ if(/לא (ענה|ענתה|חזר|חזרה|הגיב)|אין מענה|מחכה לתשובה/.test(q))return 'שתיקה לבדה לא מסבירה מה קרה. אם נקבע מועד, המתן עד שיעבור. מתי סיכמתם שיחזרו אליך?';
+ if(/אין (לי )?אישור|לא (מאושר|מוסמך)/.test(q))return '״אני צריך לבדוק את זה לפני שאוכל להתחייב.״\nעצור כאן וברר מי מוסמך לאשר ובאיזה מועד.';
+ if(topic==='פנייה למגייסים'&&!prev)return 'כדי להקל על המגייסת לענות, חבר בין דרישה אחת להישג אחד.\n״'+draft+'״\n'+question;
+ return (prev?'אפשר לנסות את הניסוח הזה ולחכות לתשובה.\n״'+draft+'״\n':question+'\n')+tip+goal
+}
+const prefix='chrisi-preview-v1:';
+const read=k=>JSON.parse(localStorage.getItem(prefix+k)||'null');
+function write(k,v){localStorage.setItem(prefix+k,JSON.stringify(v));return v}
+async function api(path,d,method){
+ if(path==='api/me')return {profile:read('profile')||{}};
+ if(path==='api/profile'){if(method==='DELETE'){localStorage.removeItem(prefix+'profile');return {}}return write('profile',d)}
+ if(path==='studio/chats')return Object.keys(localStorage).filter(k=>k.startsWith(prefix+'case:')).map(k=>JSON.parse(localStorage.getItem(k))).sort((a,b)=>b.time-a.time).map(t=>({id:t.id,name:t.notes.name,count:t.turns.length}));
+ const id=d?.id||path.split('/')[2],old=id?read('case:'+id):null;
+ if(id&&(!old||old.version!==Number(d?.version??path.split('/')[3]??old.version)))throw Error('השיחה השתנתה. פתחו אותה מחדש.');
+ if(method==='DELETE'){localStorage.removeItem(prefix+'case:'+id);return {}}
+ if(!d)return old;
+ const turns=old?.turns||d.imported||[];
+ if(path==='studio/ask'){
+   let answer;
+   if(location.protocol==='http:'&&location.hostname==='127.0.0.1'&&$('ai').checked){
+     const res=await fetch('/reply',{method:'POST',headers:{'Content-Type':'application/json','X-Chrisi':'1'},body:JSON.stringify({question:d.question,mode:d.mode,history:old?turns.filter(t=>['train','review'].includes(d.mode)||t.mode==='live').slice(-6):d.history,notes:d.notes,profile:d.profile?profile:{}})});
+     if(!res.ok)throw Error('המודל המקומי לא ענה. אפשר לבטל את הסימון ולהמשיך בתרגול המובנה.');
+     answer=(await res.json()).answer
+   }else answer=reply(d,old?turns:chat.turns);
+   const turn={mode:d.mode,question:d.question,answer};
+   if(!d.persist)return {turn};turns.push(turn)
+ }
+ const key=id||crypto.randomUUID();
+ if(id&&read('case:'+id)?.version!==old.version)throw Error('השיחה השתנתה. פתחו מחדש.');
+ return write('case:'+key,{id:key,version:d.version+1,notes:d.notes,turns,time:Date.now()})
+}
+
+window.onunhandledrejection=e=>set($('panel').open?'issue':'status',e.reason.message);
+function choose(m){mode=m;for(let b of $('modes').children)b.setAttribute('aria-pressed',b.dataset.mode===m);
+ $('q').placeholder={live:'מה הצד השני אמר לך?',train:'אני משחק את הצד השני. מה המשפט הראשון שלך?',mirror:'איזו שיחה להדגים לך?',review:'מה אמרת ואיך הצד השני הגיב?'}[m];
+ set('sub',{live:'בחרו מקרה לתרגול או כתבו משפט מהשיחה.',train:'נחליף תפקידים. אני אשחק את הצד השני ואתן לך לנסות.',mirror:'תארו לי את הרגע המסובך ואדגים מה לומר ואיפה לעצור.',review:'נבחר רגע אחד מהשיחה ונבדוק מה אפשר לעשות אחרת.'}[m])}
+for(const [m,t] of Object.entries(modes))btn('modes',t,()=>{choose(m);$('q').focus()}).dataset.mode=m;
+function fill(t,m){if($('q').value.trim()&&!confirm('להחליף את הטיוטה הנוכחית?'))return;choose(m);$('q').value=t;resize();$('q').focus()}
+for(let [title,lead,body] of [['שכר','איך לבקש יותר בלי לסכן את ההצעה?','קיבלתי הצעה של 18,000 ₪. רציתי 20,000 ₪ והמגייסת אומרת שאין גמישות.'],['מכירות','הלקוח מבקש הנחה לפני שסוגרים.','הלקוח כתב לי ״תורידו עשרה אחוז ונסגור היום״. עוד לא דיברנו על תנאי תשלום.'],['קריירה','איך לפתוח שיחה עם מגייסת?','מצאתי משרה שמעניינת אותי ואני רוצה לפנות למגייסת בלי להישמע כמו כולם.']]){
+ let b=btn('starters',lead,()=>fill(body,mode)),tag=document.createElement('b');tag.textContent=title;b.prepend(tag)}
+function resize(){let q=$('q');q.style.height='auto';q.style.height=Math.max(54,q.scrollHeight)+'px'}
+$('q').oninput=resize;
+function list(){let box=$('list');box.replaceChildren();for(let i of items.filter(i=>i.name.includes($('search').value.trim()))){
+ let b=btn('list',i.name||'ללא שם',()=>openChat(i.id));b.classList.toggle('active',chat.id===i.id);b.title=i.name+' · '+i.count+' סבבים'}
+ if(!box.children.length)box.textContent=items.length?'אין שיחות מתאימות':'כאן יופיעו שיחות שבחרת לשמור.'}
+async function refresh(){items=await api('studio/chats');list()}
+$('search').oninput=list;
+function bubble(t,kind,m){let a=document.createElement('article');a.className=kind;a.textContent=t;a.dir='auto';if(kind==='coach'){let tag=document.createElement('b');tag.textContent='כריסי  ·  '+modes[m];a.prepend(tag)}$('feed').append(a)}
+function render(){
+ set('title',chat.notes.name||(chat.turns.length?'שיחה זמנית':'שיחה חדשה'));$('welcome').hidden=!!(chat.turns.length||pending);
+ $('feed').replaceChildren();for(let t of chat.turns){bubble(t.question,'user');bubble(t.answer,'coach',t.mode)}
+ if(pending)bubble(pending,'user');
+ $('actions').replaceChildren();if(chat.turns.length&&!busy){
+ btn('actions','לתרגל עכשיו',()=>fill('בוא נתרגל את המקרה הזה. תיכנס לתפקיד הצד השני ותפתח במשפט אחד.','train'));
+ btn('actions','איך זה נשמע?',()=>fill('תן לי משוב על הניסוח שלי והצע שינוי אחד שאנסה בעצמי.','review'));
+ btn('actions','סיכום להמשך',()=>fill('סכם בקצרה את העובדות המעודכנות, מה נשאר פתוח והצעד הבא. הפרד תרגיל מעובדות ואל תכלול רף חסוי.','review'));
+ btn('actions','שמירת תשובה בזיכרון',()=>panel('pin'))}
+ $('persist').checked=!!chat.id||$('persist').checked;$('persist').disabled=!!chat.id||busy;
+ list();$('scroll').scrollTop=$('scroll').scrollHeight
+}
+function closeMenu(){$('app').classList.remove('open')}
+$('menu').onclick=()=>$('app').classList.add('open');$('shade').onclick=closeMenu;
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+async function openChat(id){
+ if(busy)return;if((!chat.id&&chat.turns.length||$('q').value.trim())&&!confirm('לעזוב בלי לשמור את השיחה הזמנית או הטיוטה?'))return;
+ let data=id?await api('studio/chats/'+id):blank();if(busy)return;chat=data;closeMenu();$('q').value='';resize();$('attach').checked=false;$('persist').checked=!!id;set('status','');choose(chat.turns.at(-1)?.mode||'live');render()}
+$('new').onclick=()=>openChat('');
+function base(){return {id:chat.id,version:chat.version,notes:chat.notes}}
+function lock(v){busy=v;for(let b of document.querySelectorAll('#app button,#app input,#q'))b.disabled=v;$('persist').disabled=v||!!chat.id}
+async function send(){
+ let q=$('q').value.trim();if(!q||busy)return;
+ let persist=$('persist').checked;
+ if(!chat.id&&chat.turns.length&&persist){panel('memory');return}
+ let data={...base(),question:q,mode,consent:true,persist,profile:$('attach').checked,history:chat.id?[]:chat.turns.filter(t=>mode==='train'||mode==='review'||['live','mirror'].includes(t.mode)).slice(-6)};
+ if(persist&&!data.notes.name)data.notes={...data.notes,name:q.slice(0,54)};
+ lock(true);pending=q;$('q').value='';resize();render();set('status','כריסי חושב על המהלך הבא…');
+ let timer=setTimeout(()=>set('status','עדיין מחכה לתשובה. אין צורך לשלוח שוב.'),12000);
+ try{let d=await api('studio/ask',data);if(persist){chat=d;await refresh().catch(()=>{})}else chat.turns.push(d.turn);set('status','')}
+ catch(e){$('q').value=q;resize();set('status',e.message)}
+ finally{clearTimeout(timer);pending='';lock(false);render();$('q').focus()}}
+$('send').onclick=send;$('q').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&!matchMedia('(pointer: coarse)').matches){e.preventDefault();send()}};
+const fields={name:'שם השיחה',goal:'מה חשוב להשיג',facts:'עובדות והחלטות שאישרתי',next:'הצעד הבא'},skills={strength:'חוזקה',pattern:'הרגל שכדאי לשים לב אליו',goal:'יעד לאימון',achievement:'הישג אחרון'};
+function panel(type){closeMenu();editing=type;let personal=type==='profile',info=type==='info',pin=type==='pin';
+ set('heading',info?'מה כריסי מקבל?':personal?'התיק המקצועי שלי':'זיכרון השיחה');
+ set('hint',info?'התרגול העצמאי מבוסס על כללים בדפדפן. במצב מודל מקומי התוכן עובר לשירות שהפעלת במחשב שלך, כולל הערות, עד שישה סבבים ותיק מקצועי אם צורף. השמירה בדפדפן אינה מוצפנת. אין לשלוח מידע רגיש.':personal?'משותף לשיחות רק כשבוחרים לצרף אותו. הימנעו מפרטי עסקה וממספרים חסויים.':(pin?'בדקו את התשובה לפני שמירה. השאירו רק עובדות שאישרתם. ':'')+'השמירה כוללת את כל השיחה במחשב הזה. ההערות יצורפו בכל תור בשיחה זו בלבד.');
+ $('fields').replaceChildren();set('issue','');$('save').hidden=info;$('erase').hidden=info||(!personal&&!chat.id);set('save',personal?'שמירת התיק':'שמירת השיחה');set('erase',personal?'מחיקת התיק':'מחיקת השיחה');
+ if(!info)for(let [k,label] of Object.entries(personal?skills:fields)){
+ let l=document.createElement('label');l.textContent=label;let f=document.createElement(k==='name'?'input':'textarea');f.name=k;f.rows=k==='facts'?5:2;f.maxLength=k==='name'?90:k==='facts'?2500:500;f.value=(personal?profile:chat.notes)[k]||'';
+ if(k==='name'&&!f.value)f.value=chat.turns[0]?.question.slice(0,54)||'';
+ if(pin&&k==='facts')f.value=[f.value,chat.turns.at(-1).answer].filter(Boolean).join('\n');
+ l.append(f);$('fields').append(l)}
+ $('panel').showModal()}
+$('panel').querySelector('.close').onclick=()=>$('panel').close();
+for(let key of ['memory','profile','info'])$(key).onclick=()=>panel(key);
+$('save').onclick=async()=>{
+ let vals={};for(let f of $('fields').querySelectorAll('[name]')){if(f.value.length>f.maxLength){set('issue','יש לקצר את הטקסט עד '+f.maxLength+' תווים');return}vals[f.name]=f.value.trim()}
+ $('save').disabled=true;try{
+ if(editing==='profile'){await api('api/profile',vals);profile=vals}
+ else{vals.name||='שיחה חדשה';chat=await api('studio/save',{...base(),notes:vals,imported:chat.id?[]:chat.turns});render();await refresh()}
+ $('panel').close();set('status','נשמר במחשב')}finally{$('save').disabled=false}};
+$('erase').onclick=async()=>{let personal=editing==='profile';if(!confirm(personal?'למחוק לצמיתות את הפרופיל המקצועי?':'למחוק לצמיתות את השיחה וההערות שלה?'))return;
+ if(personal){await api('api/profile',{},'DELETE');profile={};$('attach').checked=false}
+ else{await api('studio/chats/'+chat.id+'/'+chat.version,{},'DELETE');chat=blank();$('persist').checked=$('attach').checked=false;$('q').value='';choose('live');render();await refresh()}
+ $('panel').close();set('status','נמחק מהמחשב')};
+
+(async()=>{
+ if(location.protocol==='http:'&&location.hostname==='127.0.0.1')$('aiLabel').hidden=false;
+ try{profile=(await api('api/me')).profile;await refresh()}catch{set('status','האחסון חסום. אפשר להמשיך בשיחה זמנית.')}
+ choose('live');render();$('loading').hidden=true;$('app').hidden=false
+})();
+</script></body></html>
