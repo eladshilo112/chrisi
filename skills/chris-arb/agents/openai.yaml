@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chris-arb"
+  short_description: "אימון, ייעוץ והשוואת הצעות במשא ומתן"
+  default_prompt: "Use $chris-arb to help me negotiate in Hebrew, rehearse a response, and test an alternative."
